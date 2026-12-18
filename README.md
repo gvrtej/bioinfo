@@ -1,8 +1,5 @@
 # FASTQ read stats
 using shell commands and bash functions, I downloaded two corresponding FASTQ files of a paired-end sequencing run, and analyzed the files to determine the total number of reads as well as the average read lengths.
-# FASTQ read stats
-
-[Your one-sentence summary of what the script does.]
 
 ## Usage
 
